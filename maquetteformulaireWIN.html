@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>se connecter</title>
+    <style type="text/css">
+        #all{
+            width: 50vw;
+            border: 2px solid black;
+            margin: 20px auto;
+            padding: 0%;
+        }
+        header{
+            margin-top: 0%;
+            background: linear-gradient(to bottom,rgb(134, 181, 252),rgb(138, 160, 207));
+            
+        
+            padding: 20px;
+            
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        form button{
+            padding: 1%;
+            border-radius: 10px;
+        }
+        fieldset{
+            border: none;
+
+        }
+        legend{
+            font-size: 30px;
+            font-weight: bold;
+        }
+        table{
+            margin-inline: auto;
+        }
+        
+        main{
+            background-color: rgb(235, 234, 234);
+            padding: 20px;
+        }
+        footer{
+            background-color: lightgray;
+            position: relative;
+            margin: 0%;
+            padding: 10px;
+            height: 150px;
+        }
+        footer #text1{
+            position: absolute;
+            top: 10px;
+            left: 5px;
+            text-align: center;
+        }
+        footer #text2{
+            position: absolute;
+            top: 50px;
+            right: 2%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="all">
+        <header>
+            <h1>Cross Browser HTML5 Forms</h1>
+            <p>Lorem ipsum dolor <a href="#">sit amet consectetur</a> adipisicing elit.</p>
+        </header>
+        <main>
+            <form action="formulaire" methode="get">
+                <fieldset>
+                    <legend>Se connecter</legend>
+                        <table cellspacing="10">
+                            <tr>
+                                <td><label for="range">Slider</label></td>
+                                <td><input type="range" id="range" name="range" ></td>
+                            </tr>
+                            <tr>
+                                <td><label for="quantite">numeric Spinner</label></td>
+                                <td><input type="number" id="quantite" name="quantite" ></td>
+                            </tr>
+                            <tr>
+                                <td><label for="date">Date</label></td>
+                                <td><input type="date" id="date" name="date"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="color">pick Color</label></td>
+                                <td><input type="color" id="color" name="color"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="msg">enter your message</label></td>
+                                <td><input type="text" id="msg" name="message" placeholder="type anything"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="url">Url Field</label></td>
+                                <td><input type="url" id="url" name="url" placeholder="https://net.com"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="email">Email</label></td>
+                                <td><input type="email" placeholder="email@email.com"></td>
+                            </tr>
+                        </table>
+                        
+                </fieldset>
+                <button type="submit">Submit form</button>
+            </form>
+        </main>
+        <footer>
+            <div id="text1">
+                <p>Lorem ipsum dolor sit amet consectetur <a href="#">cumque? Doloremque</a> elit. Pariatur? <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum?</p>
+            </div>
+            <div id="text2">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> consequatur facere <a href="#">cumque? Doloremque</a> similique <br>quos cumque quas amet labore dolores accusantium?</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
