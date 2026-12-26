@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+    <style type="text/css">
+        table{
+            background: linear-gradient(to right,lightpink,rgb(185, 125, 185));
+            padding: 2%;
+            margin-inline: auto;
+            border-radius: 25px;
+        }
+        form{
+            margin: 15px auto;
+            width: 30%;
+            box-sizing: border-box;
+            font-size: 20px;
+            padding: 10px;
+            border-radius: 25px;
+            box-shadow: 5px 5px 5px 5px gray;
+        }
+        fieldset{
+            border-radius: 25px;
+        }
+        button{
+            padding: 5px;
+            box-shadow: 1px 1px 2px 2px black;
+            border-radius: 10px;
+            margin: 10px ;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Client</legend>
+            <table >
+                <tr>
+                    <td><label for="civilité">civilité</label></td>
+                    <td><input type="radio" id="civilité" name="civilité" value="Mlle"><label>Mlle</label></td>
+                    <td><input type="radio" id="civilité" name="civilité" value="Mme"><label>Mme</label></td>
+                    <td><input type="radio" id="civilité" name="civilité" value="M."><label>M.</label></td>
+                </tr>
+                <tr>
+                    <td><label for="nom" required>Nom/Prénom</label></td>
+                    <td><input type="text" id="nom" name="nom"  placeholder="saisir votre nom"></td>
+                </tr>
+                <tr>
+                    <td><label for="ad">Addess</label></td>
+                    <td><input id="ad" type="text" name="address"  placeholder="av nn n0"></td>
+                </tr>
+                <tr>
+                    <td><label for="postal" required>No postal</label></td>
+                    <td>
+                        <select id="postal" name="postal">
+                            <option value="">choisir...</option>
+                            <option value="1">889900</option>
+                            <option value="2">112004</option>
+                            <option value="3">778420</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="country" required>country</label></td>
+                    <td>
+                        <select id="country" name="country">
+                            <option>Maroc</option>
+                            <option>France</option>
+                            <option>USA</option>
+                            <option>Spain</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>plateforms</label></td>
+                    <td>
+                        <input type="checkbox"  id="html" name="html" value="html">
+                        <label for="html">html</label>
+
+                        <input type="checkbox"  id="js" name="js" value="js">
+                        <label for="js">javascript</label>
+
+                        <input type="checkbox"  id="css" name="css" value="css">
+                        <label for="css">css</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="apps" >Application</label></td>
+                    <td>
+                         <input type="text" id="navigateur" name="navigateur" list="navigateurs">
+                            <datalist id="navigateurs">
+                                <option value="Chrome">
+                                <option value="Firefox">
+                                <option value="Edge">
+                            </datalist>
+                    </td>
+                </tr>
+            </table>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+</html>
