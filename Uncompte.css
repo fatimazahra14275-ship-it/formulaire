@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(250, 242, 243);
+}
+#first{
+    border: 3px solid purple;
+    width: 50%;
+    margin-inline: auto;
+    margin-top: 100px;
+    border-radius: 25px;
+}
+#all{
+    border: 1px solid gray;
+    width: 50%;
+    margin-inline: auto;
+    
+    border-radius: 25px;
+    box-shadow: 2px 2px 2px 2px lightgray;
+    background-color: whhite;
+    padding: 10px;
+
+}
+h3{
+    opacity: .6;
+}
+input{
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border-radius: 25px;
+}
+table{
+    width: 100%;
+    padding: 10px;
+}
+input[type="checkbox"]{
+    width: 10px;
+    margin-left: 0%;
+}
+
+
+button[type="submit"]{
+    background-color: lightblue;
+    color: #000;
+    border: none; 
+    border-radius: 10px;
+    margin-right: 25px;
+
+}
+button[type="reset"]{
+    border-radius: 10px;
+    background-color: rgb(248, 74, 74);
+    color: aliceblue;
+}
+p{
+    margin-left: 200px;
+    
+}
+button{
+    padding: 10px;
+}
+span{
+    color: red;
+}

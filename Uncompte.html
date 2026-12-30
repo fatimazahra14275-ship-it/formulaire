@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votre Compte</title>
+    <link rel="stylesheet" href="Uncompte.css">
+</head>
+<body>
+    <div id="first"></div>
+    <div id="all">
+        <h1>Créer Un Compte</h1>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+        <form action="#" method="get">
+            <table cellspacing="15">
+                <tr>
+                    <td><label for="nom">Nom d'Utilisateur<span class="force">*</span></label>
+                    <input id="nom" type="text" name="nom" placeholder="Ex.You_22" required pattern="[A-Za-z0,9_]{5,15}"></td>
+                    <td><label for="adr">Address<span class="force">*</span></label>
+                    <input id="adr" type="email" name="adr" placeholder="Ex.exemple.email@email.com" required></td>
+
+                </tr>
+                <tr>
+                    <td>
+                        <label for="pass">Mote de pass<span class="force">*</span></label>
+                        <input id="pass" name="motDepass" type="text" placeholder="*****" pattern="[A-Z][a-z]\d{4}" required>
+                        <td><label for="acces">Code d'Accès<span class="force">*</span></label>
+                        <input id="acces" type="text" placeholder="Ex.XXXXXX" required pattern="[0-9]{6}"></td>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input  type="checkbox" required>
+                        J'accepte les conditions d'utilisation*
+                    </td>
+                </tr>
+                <tr>
+                    <td><button type="submit">créer mon compte</button>
+                        <button type="reset">Réinitialiser</button></td>
+                    <td><p>* Champ Obligatoir</p></td>
+                </tr>
+            </table>
+        </form>
+
+    </div>
+</body>
+</html>
