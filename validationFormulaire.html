@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="validationFormulaire.css">
+</head>
+<body>
+    <div id="first"></div>
+    <div id="all">
+        <h1>Inscription à une formation</h1>
+        <h3>Renseigner vos information personnelles</h3>
+        <form action="#" method="get">
+            
+                <table>
+                <tr>
+                    <td><label for="nom">Nom<span class="force">*</span></label>
+                    <input id="nom" type="text" name="nom" placeholder="Ex.Nom" required></td>
+                    <td><label for="prenom">Prénom<span class="force">*</span></label>
+                    <input id="prenom" type="text" name="prenom" placeholder="Ex.Prénom" required></td>
+                </tr>
+                <tr>
+                    <td><label for="Stagiaire">Code Stagiaire<span class="force">*</span></label>
+                    <input id="Stagiaire" type="text" name="Stagiaire" placeholder="Ex.ST2027" required></td>
+                    <td><label for="tel">Téléphone<span class="force">*</span></label>
+                    <input id="tel" type="tel" name="tel" placeholder="Ex.0612345678" required></td>
+                </tr>
+                <tr>
+                    <td><label for="adr">Address<span class="force">*</span></label>
+                    <input id="adr" type="email" name="adr" placeholder="Ex.exemple.email@email.com" required></td>
+
+                    <td><label for="fil">Filière<span class="force">*</span></label>
+                    
+                        <select id="fil" required>
+                            <option value="none" disabled>choisir...</option>
+                            <option>Dev Digiale</option>
+                            <option>infrastructure</option>
+                            <option>Gestion</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><button type="submit">S'inscrire</button>
+                        <button type="reset">Vider</button></td>
+                    <td><p>* Champ Obligatoir</p></td>
+                </tr>
+            </table>
+            
+        </form>
+    </div>
+</body>
+</html>
