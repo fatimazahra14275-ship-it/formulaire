@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Séjour</title>
+    <style type="text/css">
+        body{
+            background-color: hsl(120, 82%, 98%);
+        }
+        #first{
+            width: 50%;
+            border: 3px solid green;
+            border-radius: 25px;
+            margin-inline: auto;
+            margin-top: 50px;
+        }
+        #all{
+            width: 50%;
+            background-color: rgb(245, 244, 244);
+            border: 1px solid grey;
+            border-radius: 12px;
+            box-shadow: 1px 2px 2px 2px lightgrey;
+            margin-inline: auto;
+        }
+        h1,h3{
+            
+            margin: 0%;
+            margin-left: 2%;
+            margin-top: 2%;
+        }
+        h3{
+            margin-top: 0%;
+        }
+        input,select{
+            width: 100%;
+            border-radius: 25px;
+            padding: 3%;
+            box-sizing: border-box;
+        }
+        form table{
+            width: 100%;
+        }
+        span{
+            color: red;
+        }
+        td{
+            width: 50%;
+        }
+        button{
+            border-radius: 10px;
+            padding: 4px;
+        }
+        tr:last-of-type td:last-of-type{
+            text-align: end;
+            opacity: .5;
+            color: .7;
+        }
+    </style>
+</head>
+<body>
+    <div id="first"></div>
+    <div id="all">
+        <h1 style="color: rgb(1, 83, 1);">Réserver Un Séjour</h1>
+        <h3 style="opacity: .7;">Lorem ipsum dolor sit amet consectetur.</h3>
+        <form action="#" method="get">
+            <table cellspacing="10">
+                <tr>
+                    <td>
+                        <label for="client">Référence client<span>*</span></label>
+                        <input type="text" id="client" required placeholder="Ex.CL482" pattern="(CL)\d{3}">
+                    </td>
+                    <td>
+                        <label for="tel">Téléphone<span>*</span></label>
+                        <input type="tel" id="tel" required placeholder="Ex.06/0712345678" pattern="(+212)[6|7]\d{8}">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="date">Date d'arrivé<span>*</span></label>
+                        <input type="date" id="date" required>
+                    </td>
+                    <td>
+                        <label for="perso">Nombre de personnes<span>*</span></label>
+                        <select id="perso" required> 
+                            <option value="" selected disabled>Choisir...</option>
+                            <option value="1">1 personne</option>
+                            <option value="2">2 personnes</option>
+                            <option value="3">3 personnes</option>
+                            <option value="4">4 personnes</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="promo">Code promotionnel<span>*</span></label>
+                        <input type="text" id="promo" required placeholder="Ex.PROMO25" pattern="(PROMO)\d{2}">
+                    </td>
+                    <td>
+                        <label for="chambre">Type de chambre<span>*</span></label>
+                        <select id="chambre" required> 
+                            <option value="" selected disabled>Choisir...</option>
+                            <option value="simple">Simple</option>
+                            <option value="double">Double</option>
+                            <option value="suite">Suite</option>
+                            
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button type="submit">Résérver</button>
+                        <button type="reset">Réinitialiser</button>
+                    </td>
+                    <td>*Champ Obligatoire</td>
+                </tr>
+            </table>
+
+        </form>
+    </div>
+</body>
+</html>
