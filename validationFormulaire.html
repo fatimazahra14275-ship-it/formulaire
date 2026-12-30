@@ -16,15 +16,15 @@
                 <table>
                 <tr>
                     <td><label for="nom">Nom<span class="force">*</span></label>
-                    <input id="nom" type="text" name="nom" placeholder="Ex.Nom" required></td>
+                    <input id="nom" type="text" name="nom" placeholder="Ex.Nom" required pattern="[A-Z](1)[a-z]{1,40}"></td>
                     <td><label for="prenom">Prénom<span class="force">*</span></label>
-                    <input id="prenom" type="text" name="prenom" placeholder="Ex.Prénom" required></td>
+                    <input id="prenom" type="text" name="prenom" placeholder="Ex.Prénom" required pattern="[A-Za-z]{1,40}"></td>
                 </tr>
                 <tr>
                     <td><label for="Stagiaire">Code Stagiaire<span class="force">*</span></label>
-                    <input id="Stagiaire" type="text" name="Stagiaire" placeholder="Ex.ST2027" required></td>
+                    <input id="Stagiaire" type="text" name="Stagiaire" placeholder="Ex.ST2027" required pattern="(ST)\d{4}"></td>
                     <td><label for="tel">Téléphone<span class="force">*</span></label>
-                    <input id="tel" type="tel" name="tel" placeholder="Ex.0612345678" required></td>
+                    <input id="tel" type="tel" name="tel" placeholder="Ex.0612345678" required pattern="(06|07)\d{10}"></td>
                 </tr>
                 <tr>
                     <td><label for="adr">Address<span class="force">*</span></label>
